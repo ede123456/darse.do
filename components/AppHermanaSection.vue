@@ -1,6 +1,6 @@
-<!-- Seccion completa de una app hermana (Salud y Legal): cinco puntos
+<!-- Seccion completa de una app hermana (Salud, Legal y Hotel): cinco puntos
      numerados y la captura real del producto con el telefono encima.
-     Se usa dos veces desde el inicio, cambiando la prop `clave`. -->
+     Se usa tres veces desde el inicio, cambiando la prop `clave`. -->
 <template>
   <section :id="app.clave" class="section-shell hermana-shell" :style="estilo">
     <div class="container">
@@ -40,7 +40,7 @@
 </template>
 
 <script setup lang="ts">
-const props = defineProps<{ clave: 'salud' | 'legal' }>()
+const props = defineProps<{ clave: 'salud' | 'legal' | 'hotel' }>()
 
 const DETALLE = {
   salud: {
@@ -63,6 +63,17 @@ const DETALLE = {
       { titulo: 'Conflicto de intereses a tiempo', texto: 'El sistema avisa mientras se escribe la contraparte, antes de aceptar el caso.' },
       { titulo: 'Documentos que no quedan sueltos', texto: 'Se abren solo con sesion y cada apertura queda registrada.' },
       { titulo: 'Igualas y cuota litis', texto: 'Se cobran en Darse Pro con comprobante fiscal; el expediente ve el saldo.' }
+    ]
+  },
+  hotel: {
+    grande: '/apps/hotel-plano.jpg',
+    chica: '/apps/hotel-telefono.jpg',
+    puntos: [
+      { titulo: 'Reservas con disponibilidad real', texto: 'Por tipo de habitacion, con tarifas por temporada y fin de semana; nunca se vende una habitacion dos veces.' },
+      { titulo: 'Plano de ocupacion', texto: 'Habitaciones por dias: ocupadas, reservadas, bloqueadas y libres de un vistazo.' },
+      { titulo: 'Check-in y folio del huesped', texto: 'Noches, servicios y anticipos en una sola cuenta; tarjeta de registro lista para la firma.' },
+      { titulo: 'Consumos desde el POS', texto: 'El mesero carga a "Hab. 101" y ve quien esta en la habitacion; recepcion lo ve al minuto.' },
+      { titulo: 'Reserva web y check-out facturado', texto: 'Pagina publica para reservar en linea; al salir, todo se factura en la caja con e-CF.' }
     ]
   }
 } as const

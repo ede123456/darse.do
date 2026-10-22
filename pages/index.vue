@@ -7,6 +7,7 @@
       <RestauranteSection />
       <AppHermanaSection clave="salud" />
       <AppHermanaSection clave="legal" />
+      <AppHermanaSection clave="hotel" />
       <ComercioServiciosSection />
       <QuieroDoSection />
       <NucleoSection />
@@ -35,10 +36,10 @@
 useSeoMeta({
   title: 'Darse Pro | Una aplicacion para cada rubro',
   description:
-    'Restaurante, comercio, clinica, bufete o servicios: Darse Pro viene en cinco versiones, cada una con lo que ese negocio necesita, y todas facturan con comprobante fiscal electronico.',
+    'Restaurante, comercio, clinica, bufete, hotel o servicios: Darse Pro viene en seis versiones, cada una con lo que ese negocio necesita, y todas facturan con comprobante fiscal electronico.',
   ogTitle: 'Darse Pro | Una aplicacion para cada rubro',
   ogDescription:
-    'Cinco apps, un solo sistema: mesas y comandas, punto de venta, agenda de pacientes, expedientes del bufete y rutas de entrega, con facturacion e-CF.',
+    'Seis apps, un solo sistema: mesas y comandas, punto de venta, agenda de pacientes, expedientes del bufete, reservas y folios del hotel y rutas de entrega, con facturacion e-CF.',
   ogType: 'website'
 })
 

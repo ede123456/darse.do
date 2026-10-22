@@ -1,4 +1,4 @@
-<!-- Las cinco apps por rubro + la ficha de la elegida. Es la seccion que
+<!-- Las seis apps por rubro + la ficha de la elegida. Es la seccion que
      ordena la pagina: el visitante se reconoce aqui y de aqui baja a la
      seccion completa de su rubro. Los datos salen de composables/apps.ts -->
 <template>
@@ -85,7 +85,7 @@ const elegir = async (clave: string) => {
 <style scoped>
 .familia-shell { padding-top: 1rem; }
 
-.familia { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.9rem; }
+.familia { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.9rem; }
 
 .app-card {
   display: flex; flex-direction: column; gap: 0.5rem; text-align: left; cursor: pointer;

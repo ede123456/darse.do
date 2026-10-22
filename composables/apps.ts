@@ -1,4 +1,4 @@
-// Las cinco versiones de Darse Pro, una por rubro. Es la fuente unica: la
+// Las seis versiones de Darse Pro, una por rubro. Es la fuente unica: la
 // usan el selector del inicio, el menu y cada seccion de rubro, de modo que
 // el color y el nombre no se repitan a mano en cada componente.
 
@@ -25,7 +25,8 @@ const ICONOS = {
   comercio: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16l-1 5H5L4 4Zm1 7h14v9H5v-9Zm4 2v5h6v-5H9Z"/></svg>',
   salud: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.4-7-9.6A4.4 4.4 0 0 1 12 8a4.4 4.4 0 0 1 7 3.4C19 16.6 12 21 12 21Z"/></svg>',
   legal: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 2h2v3h7v2h-2.2l2.9 6.4A3.8 3.8 0 0 1 17 17a3.8 3.8 0 0 1-3.7-3.6L16.2 7H13v12h4v2H7v-2h4V7H7.8l2.9 6.4A3.8 3.8 0 0 1 7 17a3.8 3.8 0 0 1-3.7-3.6L6.2 7H4V5h7V2Z"/></svg>',
-  servicios: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 7-4-4-3 3 4 4 3-3ZM3 17.2 12.6 7.6l3.8 3.8L6.8 21H3v-3.8Z"/></svg>'
+  servicios: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 7-4-4-3 3 4 4 3-3ZM3 17.2 12.6 7.6l3.8 3.8L6.8 21H3v-3.8Z"/></svg>',
+  hotel: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3Zm12-6h-8v7H3V5H1v15h2v-3h18v3h2v-9c0-2.21-1.79-4-4-4Z"/></svg>'
 }
 
 export const APPS: AppRubro[] = [
@@ -110,6 +111,27 @@ export const APPS: AppRubro[] = [
     ],
     imagen: '/apps/legal-hoy.jpg',
     imagenAlt: 'Panel del dia en Darse Pro Legal'
+  },
+  {
+    clave: 'hotel',
+    nombre: 'Darse Pro Hotel',
+    para: 'Hoteles, posadas y apartahoteles',
+    resumen: 'Hoteles y posadas',
+    titular: 'De la reserva al check-out, con el consumo cargado a la habitacion.',
+    dominio: 'hotel.darse.do',
+    ancla: '#hotel',
+    color: '#b7791f',
+    colorSuave: '#fbf3e3',
+    colorHondo: '#8a5a12',
+    icono: ICONOS.hotel,
+    modulos: ['Reservas', 'Plano de ocupacion', 'Check-in y folio', 'Consumos del POS', 'Reserva web'],
+    puntos: [
+      'Reserva en recepcion o por internet, con disponibilidad por tipo de habitacion y tarifas por temporada.',
+      'El restaurante y la tienda cargan a "Hab. 101" desde el POS y el folio lo ve al instante.',
+      'El check-out junta noches, servicios y consumos en un pedido que la caja factura con e-CF.'
+    ],
+    imagen: '/apps/hotel-hoy.jpg',
+    imagenAlt: 'Panel del dia en Darse Pro Hotel'
   },
   {
     clave: 'servicios',
