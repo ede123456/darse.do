@@ -6,7 +6,7 @@ export const useEmpresa = () => ({
   rnc: '131614124',
 
   // Dirección física PERMANENTE (requisito del banco)
-  direccion: 'Calle Mellaa #29B',
+  direccion: 'Calle Duarte #37',
   ciudad: 'Sánchez, Samaná',
   pais: 'República Dominicana',
 
