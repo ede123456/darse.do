@@ -2,9 +2,9 @@
   <div class="legal-shell">
     <header class="legal-header">
       <div class="container legal-header-row">
-        <NuxtLink to="/" class="legal-brand" aria-label="DarsePOS inicio">
-          <img src="/logo-symbol.svg" alt="DarsePOS" class="legal-brand-logo">
-          <span>DarsePOS</span>
+        <NuxtLink to="/" class="legal-brand" aria-label="Darse Pro inicio">
+          <img src="/logo-symbol.svg" alt="Darse Pro" class="legal-brand-logo">
+          <span>Darse Pro</span>
         </NuxtLink>
         <NuxtLink to="/" class="legal-back">← Volver al inicio</NuxtLink>
       </div>

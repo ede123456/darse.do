@@ -5,7 +5,7 @@
         <UiSectionHeading
           eyebrow="Servicios"
           title="Modulos pensados para operar mejor desde el primer dia."
-          description="DarsePOS combina funciones esenciales y modulos avanzados para emprendedores, pequenos negocios y empresas que necesitan mas control."
+          description="Darse Pro combina funciones esenciales y modulos avanzados para emprendedores, pequenos negocios y empresas que necesitan mas control."
         />
       </div>
 

@@ -4,7 +4,7 @@
       <div class="footer-brand">
         <img loading="lazy" decoding="async" src="/logo-darse.svg" alt="DARSE sistema de innovacion" class="footer-logo">
         <p class="footer-copy">
-          DarsePOS ofrece soluciones rapidas, simples y poderosas para facturacion, ventas y gestion empresarial.
+          Darse Pro ofrece soluciones rapidas, simples y poderosas para facturacion, ventas y gestion empresarial.
         </p>
         <address class="footer-address">
           <strong>{{ empresa.razonSocial }}</strong><br>

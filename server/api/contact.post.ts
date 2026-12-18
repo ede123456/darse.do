@@ -57,7 +57,7 @@ export default defineEventHandler(async (event) => {
   })
 
   await transporter.sendMail({
-    from: `"Formulario DarsePOS" <${contactFromEmail}>`,
+    from: `"Formulario Darse Pro" <${contactFromEmail}>`,
     to: contactToEmail,
     replyTo: email,
     subject: `Nuevo mensaje desde la web de DARSE: ${name}`,

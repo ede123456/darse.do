@@ -41,5 +41,5 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'legal' })
 const empresa = useEmpresa()
-useSeoMeta({ title: 'Políticas de seguridad | DarsePOS' })
+useSeoMeta({ title: 'Políticas de seguridad | Darse Pro' })
 </script>

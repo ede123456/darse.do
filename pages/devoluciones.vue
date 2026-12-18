@@ -6,7 +6,7 @@
     <p>
       En <strong>{{ empresa.razonSocial }}</strong> queremos que conozcas con claridad tus derechos
       y responsabilidades como cliente y tarjetahabiente antes de realizar cualquier compra.
-      <strong>DarsePOS</strong> es un servicio de software por suscripción (SaaS) para facturación,
+      <strong>Darse Pro</strong> es un servicio de software por suscripción (SaaS) para facturación,
       ventas y gestión empresarial; es un <strong>producto digital de acceso inmediato</strong>,
       por lo que esta política se adapta a esa naturaleza.
     </p>
@@ -63,5 +63,5 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'legal' })
 const empresa = useEmpresa()
-useSeoMeta({ title: 'Devoluciones y reembolsos | DarsePOS' })
+useSeoMeta({ title: 'Devoluciones y reembolsos | Darse Pro' })
 </script>

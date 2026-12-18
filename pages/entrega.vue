@@ -4,7 +4,7 @@
     <p class="legal-updated">Última actualización: 15 de junio de 2026</p>
 
     <p>
-      <strong>DarsePOS</strong> es un <strong>servicio digital</strong>: no se envían bienes físicos.
+      <strong>Darse Pro</strong> es un <strong>servicio digital</strong>: no se envían bienes físicos.
       La "entrega" consiste en la activación del acceso al sistema una vez confirmado el pago.
     </p>
 
@@ -42,5 +42,5 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'legal' })
 const empresa = useEmpresa()
-useSeoMeta({ title: 'Política de entrega | DarsePOS' })
+useSeoMeta({ title: 'Política de entrega | Darse Pro' })
 </script>

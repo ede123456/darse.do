@@ -4,13 +4,13 @@
     <p class="legal-updated">Última actualización: 15 de junio de 2026</p>
 
     <p>
-      Estos términos rigen el uso de <strong>DarsePOS</strong>, propiedad de
+      Estos términos rigen el uso de <strong>Darse Pro</strong>, propiedad de
       <strong>{{ empresa.razonSocial }}</strong>. Al contratar o utilizar el servicio, aceptas estas condiciones.
     </p>
 
     <h2>1. Descripción del servicio</h2>
     <p>
-      DarsePOS es un software por suscripción para facturación, ventas y gestión empresarial,
+      Darse Pro es un software por suscripción para facturación, ventas y gestión empresarial,
       ofrecido en planes estándar y personalizados.
     </p>
 
@@ -38,7 +38,7 @@
 
     <h2>5. Propiedad intelectual</h2>
     <p>
-      El software, la marca y los contenidos de DarsePOS son propiedad de {{ empresa.razonSocial }} y
+      El software, la marca y los contenidos de Darse Pro son propiedad de {{ empresa.razonSocial }} y
       están protegidos por la ley.
     </p>
 
@@ -72,5 +72,5 @@
 <script setup lang="ts">
 definePageMeta({ layout: 'legal' })
 const empresa = useEmpresa()
-useSeoMeta({ title: 'Términos y condiciones | DarsePOS' })
+useSeoMeta({ title: 'Términos y condiciones | Darse Pro' })
 </script>
