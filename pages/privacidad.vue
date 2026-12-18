@@ -1,7 +1,7 @@
 <template>
   <div>
     <h1>Política de privacidad</h1>
-    <p class="legal-updated">Última actualización: 2 de noviembre de 2026</p>
+    <p class="legal-updated">Última actualización: 18 de diciembre de 2026</p>
 
     <p>
       Esta política describe cómo <strong>{{ empresa.razonSocial }}</strong> recopila, usa y protege
@@ -40,6 +40,11 @@
         El certificado digital de cada empresa para firmar sus e-CF y su clave, que se guarda cifrada.
       </li>
       <li>
+        Mensajes de WhatsApp de las empresas que conectan su número a Darse Pro: teléfono y nombre de
+        perfil de quien escribe, el contenido de los mensajes, los archivos enviados y los estados de
+        entrega y lectura.
+      </li>
+      <li>
         Registros de seguridad: inicios de sesión y cambios de configuración, con usuario, fecha, IP y
         equipo.
       </li>
@@ -75,27 +80,58 @@
       </li>
     </ul>
 
-    <h2>5. Compartir con terceros</h2>
+    <h2>5. Mensajería por WhatsApp</h2>
+    <ul>
+      <li>
+        Darse Pro permite a cada empresa conectar su propia cuenta de WhatsApp Business para atender
+        a sus clientes desde el sistema. Para ello usamos la plataforma de WhatsApp Business de Meta
+        Platforms, Inc.
+      </li>
+      <li>
+        La empresa es la responsable de los datos de las personas que le escriben y decide cómo se
+        usan. {{ empresa.razonSocial }} los trata como encargado, solo para prestar el servicio: no
+        los vende ni los usa para publicidad propia o de terceros.
+      </li>
+      <li>
+        Los mensajes se transmiten a través de Meta, que los trata según sus propias condiciones y
+        su política de privacidad.
+      </li>
+      <li>
+        Las credenciales de la cuenta de WhatsApp de cada empresa se guardan cifradas y se eliminan
+        cuando la empresa desconecta su número.
+      </li>
+      <li>
+        Si escribiste por WhatsApp a una empresa que usa Darse Pro y quieres acceder a tus datos,
+        corregirlos o eliminarlos, dirígete a esa empresa. También puedes escribirnos a
+        <a :href="`mailto:${empresa.email}`">{{ empresa.email }}</a> y trasladaremos tu solicitud.
+      </li>
+    </ul>
+
+    <h2>6. Compartir con terceros</h2>
     <p>
-      Solo compartimos datos con la DGII y los compradores (en el caso de los e-CF), con el
-      procesador de pagos y con los proveedores de infraestructura necesarios para operar el
+      Solo compartimos datos con la DGII y los compradores (en el caso de los e-CF), con Meta
+      Platforms, Inc. (cuando la empresa usa la mensajería por WhatsApp), con el procesador de
+      pagos y con los proveedores de infraestructura necesarios para operar el
       servicio, bajo deberes de confidencialidad. <strong>No vendemos datos personales.</strong>
     </p>
 
-    <h2>6. Seguridad</h2>
+    <h2>7. Seguridad</h2>
     <p>
       Toda comunicación viaja cifrada (HTTPS) y la base de datos se cifra en reposo. El acceso de
       cada usuario se limita a las funciones de su perfil, los intentos fallidos de inicio de sesión
       se bloquean y los eventos de seguridad quedan en una bitácora que no se puede modificar.
     </p>
 
-    <h2>7. Conservación</h2>
+    <h2>8. Conservación</h2>
     <p>
       Conservamos los datos mientras la cuenta esté activa. Los comprobantes fiscales se conservan
       durante el plazo que exige la normativa tributaria; los registros de seguridad, durante 2 años.
+      Las conversaciones de WhatsApp se conservan mientras la empresa mantenga su cuenta; los
+      archivos recibidos por WhatsApp se borran pasado el plazo que cada empresa configure (90 días
+      si no lo cambia).
     </p>
 
-    <h2>8. Tus derechos</h2>
+    <h2>9. Tus derechos</h2>
     <p>
       Puedes solicitar acceso, rectificación, actualización o eliminación de tus datos escribiendo a
       <a :href="`mailto:${empresa.email}`">{{ empresa.email }}</a>. Los datos que una empresa
@@ -103,13 +139,13 @@
       pueden eliminarse antes del plazo legal de conservación.
     </p>
 
-    <h2>9. Cookies</h2>
+    <h2>10. Cookies</h2>
     <p>
       El sitio puede usar cookies técnicas y de medición para su correcto funcionamiento y para
       entender cómo se usa. Puedes administrarlas desde tu navegador.
     </p>
 
-    <h2>10. Cambios</h2>
+    <h2>11. Cambios</h2>
     <p>
       Podemos actualizar esta política; publicaremos la versión vigente en esta página con su fecha
       de actualización.
