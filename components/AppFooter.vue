@@ -18,6 +18,7 @@
         <strong>Enlaces</strong>
         <a href="/#inicio">Inicio</a>
         <a href="/#planes">Planes</a>
+        <NuxtLink to="/crm-whatsapp">CRM con WhatsApp</NuxtLink>
         <a href="/#contacto">Contacto</a>
       </div>
 

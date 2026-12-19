@@ -30,6 +30,7 @@
         </a>
         <a href="#quierodo" @click="isOpen = false">Quiero.do</a>
         <a href="#nucleo" @click="isOpen = false">El sistema</a>
+        <NuxtLink to="/crm-whatsapp" @click="isOpen = false">CRM</NuxtLink>
         <a href="#planes" @click="isOpen = false">Planes</a>
         <a href="#contacto" @click="isOpen = false">Contacto</a>
       </div>

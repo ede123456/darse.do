@@ -19,6 +19,17 @@
           <p>{{ b.texto }}</p>
         </article>
       </div>
+
+      <NuxtLink to="/crm-whatsapp" class="crm-aviso reveal">
+        <span class="crm-ico" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path fill="currentColor" d="M16.03 3.2c-7.08 0-12.82 5.74-12.82 12.82 0 2.27.59 4.48 1.72 6.43L3 29.8l7.56-1.88a12.76 12.76 0 0 0 5.47 1.23h.01c7.08 0 12.82-5.74 12.82-12.82 0-3.43-1.34-6.66-3.77-9.08A12.73 12.73 0 0 0 16.03 3.2Z"/></svg>
+        </span>
+        <span class="crm-texto">
+          <b>Nuevo: CRM con WhatsApp</b>
+          <span>Tu número de WhatsApp dentro de Darse Pro, con tickets, prioridad y bandeja para todo tu equipo.</span>
+        </span>
+        <span class="crm-ir">Conocer →</span>
+      </NuxtLink>
     </div>
   </section>
 </template>
@@ -60,6 +71,16 @@ const bloques = [
 .n-card b { font-size: 0.94rem; }
 .n-card p { margin: 0.28rem 0 0; font-size: 0.83rem; color: var(--color-muted); line-height: 1.45; }
 
+.crm-aviso { display: flex; align-items: center; gap: 1rem; margin-top: 1.2rem; padding: 1.1rem 1.3rem; background: #fff; border: 1px solid rgba(93,177,48,.3); border-radius: var(--radius-lg); transition: transform .25s ease, box-shadow .25s ease; }
+.crm-aviso:hover { transform: translateY(-2px); box-shadow: var(--shadow-soft); }
+.crm-ico { width: 42px; height: 42px; border-radius: 13px; background: #25d366; color: #fff; display: grid; place-items: center; flex: 0 0 42px; }
+.crm-ico svg { width: 22px; height: 22px; }
+.crm-texto { display: grid; gap: .15rem; flex: 1; }
+.crm-texto b { font-size: .98rem; }
+.crm-texto span { font-size: .86rem; color: var(--color-muted); line-height: 1.45; }
+.crm-ir { font-weight: 600; color: var(--color-green-deep); white-space: nowrap; }
+
 @media (max-width: 1000px) { .nucleo { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 620px) { .crm-ir { display: none; } }
 @media (max-width: 620px) { .nucleo { grid-template-columns: 1fr; } }
 </style>
