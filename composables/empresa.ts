@@ -15,6 +15,8 @@ export const useEmpresa = () => ({
   telefono: '829-470-8000',
   telefonoIntl: '+1 829 470 8000',
   whatsapp: 'https://wa.me/18294708000',
+  // Registro de empresas con prueba gratis (pantalla de la app).
+  registroUrl: 'https://app.darse.do/#/registro',
   horario: 'Lunes a viernes, 9:00 a.m. – 6:00 p.m. (hora de RD)',
 
   // Moneda (requisito del banco: debe representarse en RD$ / DOP)

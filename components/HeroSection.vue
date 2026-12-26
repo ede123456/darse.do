@@ -18,13 +18,17 @@
           Todo tu negocio conectado en una experiencia clara, moderna y pensada para moverse contigo.
         </p>
         <div class="hero-actions">
-          <a href="#rubros" class="btn btn-primary">Ver mi rubro</a>
-          <a href="#contacto" class="btn btn-secondary">Hablar con un asesor</a>
+          <a :href="empresa.registroUrl" class="btn btn-primary">Prueba gratis</a>
+          <a href="#rubros" class="btn btn-secondary">Ver mi rubro</a>
         </div>
       </div>
     </div>
   </section>
 </template>
+
+<script setup lang="ts">
+const empresa = useEmpresa()
+</script>
 
 <style scoped>
 .hero-copy h1 em { font-style: normal; color: var(--color-green-deep); }

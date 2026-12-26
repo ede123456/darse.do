@@ -28,7 +28,7 @@
           >
             {{ isExpanded(plan.name) ? 'Ver menos' : 'Ver mas' }}
           </button>
-          <a href="#contacto" class="btn" :class="plan.featured ? 'btn-primary' : 'btn-secondary'">Elegir plan</a>
+          <a :href="plan.usd ? empresa.registroUrl : '#contacto'" class="btn" :class="plan.featured ? 'btn-primary' : 'btn-secondary'">{{ plan.usd ? 'Probar gratis' : 'Elegir plan' }}</a>
         </article>
       </div>
     </div>
